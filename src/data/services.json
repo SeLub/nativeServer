@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Web Development",
+    "description": "Custom web applications built with modern technologies",
+    "price": 150,
+    "duration": "2-4 weeks",
+    "features": ["Responsive Design", "Cross-browser Compatibility", "SEO Optimization"]
+  },
+  {
+    "id": 2,
+    "name": "Mobile Development",
+    "description": "iOS and Android apps with native performance",
+    "price": 200,
+    "duration": "4-8 weeks",
+    "features": ["Native Performance", "App Store Publishing", "Push Notifications"]
+  },
+  {
+    "id": 3,
+    "name": "Consulting",
+    "description": "Technical consulting services for your business needs",
+    "price": 100,
+    "duration": "Per hour",
+    "features": ["Technical Strategy", "Code Review", "Architecture Planning"]
+  },
+  {
+    "id": 4,
+    "name": "UI/UX Design",
+    "description": "Beautiful and user-friendly interface design",
+    "price": 120,
+    "duration": "1-2 weeks",
+    "features": ["Wireframing", "Prototyping", "User Testing"]
+  }
+]
